@@ -185,5 +185,8 @@ LEDの個数の設定は`config.h`に書く必要があるっぽい。なぜな�
 ```c
 #define RGB_MATRIX_DEFAULT_MODE RGB_MATRIX_CYCLE_UP_DOWN
 ```
-ただし、初期アニメーションの設定が`RGB_MATRIX_STARTUP_MOD`から`RGB_MATRIX_DEFAULT_MODE`に変わってる。  
-https://github.com/qmk/qmk_firmware/blob/master/docs/ChangeLog/20221126.md
+初期アニメーションの設定は`RGB_MATRIX_STARTUP_MOD`（旧`RGB_MATRIX_DEFAULT_MODE`）  
+
+<br>
+
+全部info.jsonに書けるようになるといいなぁ😮‍💨
